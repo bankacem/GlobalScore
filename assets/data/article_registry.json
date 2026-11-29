@@ -4931,5 +4931,111 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494111": {
+    "eventId": "2494111",
+    "slug": "2026-11-29-fulham-bournemouth",
+    "date": "2026-11-29",
+    "home": "Fulham",
+    "away": "Bournemouth",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494112": {
+    "eventId": "2494112",
+    "slug": "2026-11-29-arsenal-manchester-city",
+    "date": "2026-11-29",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494113": {
+    "eventId": "2494113",
+    "slug": "2026-11-29-everton-liverpool",
+    "date": "2026-11-29",
+    "home": "Everton",
+    "away": "Liverpool",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506299": {
+    "eventId": "2506299",
+    "slug": "2026-11-29-valencia-osasuna",
+    "date": "2026-11-29",
+    "home": "Valencia",
+    "away": "Osasuna",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506301": {
+    "eventId": "2506301",
+    "slug": "2026-11-29-celta-vigo-villarreal",
+    "date": "2026-11-29",
+    "home": "Celta Vigo",
+    "away": "Villarreal",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506306": {
+    "eventId": "2506306",
+    "slug": "2026-11-29-deportivo-de-a-coruna-barcelona",
+    "date": "2026-11-29",
+    "home": "Deportivo de A Coruña",
+    "away": "Barcelona",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-11-29-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-11-29-matchday-football-guide",
+    "date": "2026-11-29",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-11-29T14:18:48.874634+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
