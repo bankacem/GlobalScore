@@ -5083,5 +5083,51 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494122": {
+    "eventId": "2494122",
+    "slug": "2026-12-02-liverpool-sunderland",
+    "date": "2026-12-02",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "lastGenerated": "2026-12-01T23:56:21.436356+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506397": {
+    "eventId": "2506397",
+    "slug": "2026-12-02-real-sociedad-real-madrid",
+    "date": "2026-12-02",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "lastGenerated": "2026-12-01T23:56:21.436356+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-02-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-02-matchday-football-guide",
+    "date": "2026-12-02",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-01T23:56:21.436356+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
