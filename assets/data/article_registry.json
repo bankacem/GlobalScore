@@ -5129,5 +5129,51 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494123": {
+    "eventId": "2494123",
+    "slug": "2026-12-03-tottenham-hotspur-fulham",
+    "date": "2026-12-03",
+    "home": "Tottenham Hotspur",
+    "away": "Fulham",
+    "lastGenerated": "2026-12-03T05:07:11.369268+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506314": {
+    "eventId": "2506314",
+    "slug": "2026-12-04-deportivo-alaves-espanyol",
+    "date": "2026-12-04",
+    "home": "Deportivo Alavés",
+    "away": "Espanyol",
+    "lastGenerated": "2026-12-03T05:07:11.369268+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-03-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-03-matchday-football-guide",
+    "date": "2026-12-03",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-03T05:07:11.369268+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
