@@ -5175,5 +5175,36 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494135": {
+    "eventId": "2494135",
+    "slug": "2026-12-05-chelsea-liverpool",
+    "date": "2026-12-05",
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "lastGenerated": "2026-12-04T05:59:42.316597+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-04-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-04-matchday-football-guide",
+    "date": "2026-12-04",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-04T05:59:42.316597+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
