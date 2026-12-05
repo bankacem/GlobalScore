@@ -5206,5 +5206,96 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494130": {
+    "eventId": "2494130",
+    "slug": "2026-12-05-manchester-united-coventry-city",
+    "date": "2026-12-05",
+    "home": "Manchester United",
+    "away": "Coventry City",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494132": {
+    "eventId": "2494132",
+    "slug": "2026-12-05-bournemouth-hull-city",
+    "date": "2026-12-05",
+    "home": "Bournemouth",
+    "away": "Hull City",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506309": {
+    "eventId": "2506309",
+    "slug": "2026-12-05-barcelona-celta-vigo",
+    "date": "2026-12-05",
+    "home": "Barcelona",
+    "away": "Celta Vigo",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506312": {
+    "eventId": "2506312",
+    "slug": "2026-12-05-villarreal-real-sociedad",
+    "date": "2026-12-05",
+    "home": "Villarreal",
+    "away": "Real Sociedad",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506317": {
+    "eventId": "2506317",
+    "slug": "2026-12-05-rayo-vallecano-levante",
+    "date": "2026-12-05",
+    "home": "Rayo Vallecano",
+    "away": "Levante",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-05-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-05-matchday-football-guide",
+    "date": "2026-12-05",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-05T14:25:59.985343+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
