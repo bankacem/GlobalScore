@@ -5297,5 +5297,111 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494131": {
+    "eventId": "2494131",
+    "slug": "2026-12-06-newcastle-united-sunderland",
+    "date": "2026-12-06",
+    "home": "Newcastle United",
+    "away": "Sunderland",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494133": {
+    "eventId": "2494133",
+    "slug": "2026-12-06-everton-fulham",
+    "date": "2026-12-06",
+    "home": "Everton",
+    "away": "Fulham",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494134": {
+    "eventId": "2494134",
+    "slug": "2026-12-06-tottenham-hotspur-arsenal",
+    "date": "2026-12-06",
+    "home": "Tottenham Hotspur",
+    "away": "Arsenal",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506310": {
+    "eventId": "2506310",
+    "slug": "2026-12-06-atletico-madrid-real-betis",
+    "date": "2026-12-06",
+    "home": "Atlético Madrid",
+    "away": "Real Betis",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506311": {
+    "eventId": "2506311",
+    "slug": "2026-12-06-athletic-bilbao-real-madrid",
+    "date": "2026-12-06",
+    "home": "Athletic Bilbao",
+    "away": "Real Madrid",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506315": {
+    "eventId": "2506315",
+    "slug": "2026-12-06-getafe-valencia",
+    "date": "2026-12-06",
+    "home": "Getafe",
+    "away": "Valencia",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-06-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-06-matchday-football-guide",
+    "date": "2026-12-06",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-06T14:28:02.288106+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
