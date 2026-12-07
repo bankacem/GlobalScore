@@ -5403,5 +5403,51 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2506313": {
+    "eventId": "2506313",
+    "slug": "2026-12-07-sevilla-malaga",
+    "date": "2026-12-07",
+    "home": "Sevilla",
+    "away": "Málaga",
+    "lastGenerated": "2026-12-07T17:06:47.674725+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561160": {
+    "eventId": "2561160",
+    "slug": "2026-12-08-tala-ea-el-gaish-wadi-degla",
+    "date": "2026-12-08",
+    "home": "Tala'ea El Gaish",
+    "away": "Wadi Degla",
+    "lastGenerated": "2026-12-07T17:06:47.674725+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-07-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-07-matchday-football-guide",
+    "date": "2026-12-07",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-07T17:06:47.674725+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
