@@ -2503,11 +2503,11 @@
   },
   "snapshot:2506246": {
     "eventId": "2506246",
-    "slug": "2026-10-10-rayo-vallecano-athletic-bilbao",
-    "date": "2026-10-10",
+    "slug": "2026-12-09-rayo-vallecano-athletic-bilbao",
+    "date": "2026-12-09",
     "home": "Rayo Vallecano",
     "away": "Athletic Bilbao",
-    "lastGenerated": "2026-10-10T11:12:46.337309+00:00",
+    "lastGenerated": "2026-12-08T16:47:47.559004+00:00",
     "languages": [
       "ar",
       "en",
@@ -5441,6 +5441,52 @@
     "home": "GlobalScore",
     "away": "Matchday guide",
     "lastGenerated": "2026-12-07T17:06:47.674725+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
+  },
+  "snapshot:2561161": {
+    "eventId": "2561161",
+    "slug": "2026-12-08-national-bank-of-egypt-el-gouna",
+    "date": "2026-12-08",
+    "home": "National Bank of Egypt",
+    "away": "El Gouna",
+    "lastGenerated": "2026-12-08T16:47:47.559004+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561162": {
+    "eventId": "2561162",
+    "slug": "2026-12-08-al-ittihad-alexandria-enppi",
+    "date": "2026-12-08",
+    "home": "Al Ittihad Alexandria",
+    "away": "ENPPI",
+    "lastGenerated": "2026-12-08T16:47:47.559004+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-08-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-08-matchday-football-guide",
+    "date": "2026-12-08",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-08T16:47:47.559004+00:00",
     "languages": [
       "ar",
       "en",
