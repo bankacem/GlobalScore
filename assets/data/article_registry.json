@@ -5495,5 +5495,66 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2561165": {
+    "eventId": "2561165",
+    "slug": "2026-12-09-zamalek-al-masry",
+    "date": "2026-12-09",
+    "home": "Zamalek",
+    "away": "Al Masry",
+    "lastGenerated": "2026-12-09T19:01:03.689569+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561166": {
+    "eventId": "2561166",
+    "slug": "2026-12-09-modern-sport-el-qanah",
+    "date": "2026-12-09",
+    "home": "Modern Sport",
+    "away": "El Qanah",
+    "lastGenerated": "2026-12-09T19:01:03.689569+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561164": {
+    "eventId": "2561164",
+    "slug": "2026-12-10-petrojet-pyramids",
+    "date": "2026-12-10",
+    "home": "Petrojet",
+    "away": "Pyramids",
+    "lastGenerated": "2026-12-09T19:01:03.689569+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-09-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-09-matchday-football-guide",
+    "date": "2026-12-09",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-09T19:01:03.689569+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
