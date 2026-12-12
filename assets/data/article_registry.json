@@ -5617,5 +5617,51 @@
       "es"
     ],
     "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494142": {
+    "eventId": "2494142",
+    "slug": "2026-12-13-arsenal-bournemouth",
+    "date": "2026-12-13",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "lastGenerated": "2026-12-12T20:47:57.885712+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506319": {
+    "eventId": "2506319",
+    "slug": "2026-12-13-atletico-madrid-valencia",
+    "date": "2026-12-13",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "lastGenerated": "2026-12-12T20:47:57.885712+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-13-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-13-matchday-football-guide",
+    "date": "2026-12-13",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-12T20:47:57.885712+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
