@@ -5663,5 +5663,65 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494145": {
+    "eventId": "2494145",
+    "slug": "2026-12-13-crystal-palace-manchester-united",
+    "date": "2026-12-13",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "lastGenerated": "2026-12-13T19:58:52.603602+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494147": {
+    "eventId": "2494147",
+    "slug": "2026-12-14-hull-city-tottenham-hotspur",
+    "date": "2026-12-14",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "lastGenerated": "2026-12-13T19:58:52.603602+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506324": {
+    "eventId": "2506324",
+    "slug": "2026-12-13-real-madrid-osasuna",
+    "date": "2026-12-13",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "lastGenerated": "2026-12-13T19:58:52.603602+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561170": {
+    "eventId": "2561170",
+    "slug": "2026-12-14-smouha-zamalek",
+    "date": "2026-12-14",
+    "home": "Smouha",
+    "away": "Zamalek",
+    "lastGenerated": "2026-12-13T19:58:52.603602+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
   }
 }
