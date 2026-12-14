@@ -5723,5 +5723,36 @@
       "es"
     ],
     "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561173": {
+    "eventId": "2561173",
+    "slug": "2026-12-15-el-gouna-abou-qir-fertilizers",
+    "date": "2026-12-15",
+    "home": "El Gouna",
+    "away": "Abou Qir Fertilizers",
+    "lastGenerated": "2026-12-14T22:46:46.330618+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-15-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-15-matchday-football-guide",
+    "date": "2026-12-15",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-14T22:46:46.330618+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
