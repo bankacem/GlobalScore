@@ -5754,5 +5754,66 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2561177": {
+    "eventId": "2561177",
+    "slug": "2026-12-16-al-mokawloon-al-arab-modern-sport",
+    "date": "2026-12-16",
+    "home": "Al-Mokawloon al-Arab",
+    "away": "Modern Sport",
+    "lastGenerated": "2026-12-16T01:16:37.101614+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561178": {
+    "eventId": "2561178",
+    "slug": "2026-12-16-al-masry-ghazl-el-mahalla",
+    "date": "2026-12-16",
+    "home": "Al Masry",
+    "away": "Ghazl El Mahalla",
+    "lastGenerated": "2026-12-16T01:16:37.101614+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561179": {
+    "eventId": "2561179",
+    "slug": "2026-12-16-enppi-tala-ea-el-gaish",
+    "date": "2026-12-16",
+    "home": "ENPPI",
+    "away": "Tala'ea El Gaish",
+    "lastGenerated": "2026-12-16T01:16:37.101614+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-16-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-16-matchday-football-guide",
+    "date": "2026-12-16",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-16T01:16:37.101614+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
