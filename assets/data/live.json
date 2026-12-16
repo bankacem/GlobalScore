@@ -131,8 +131,8 @@
       "awayAr": "Modern Sport",
       "homeLogo": "https://r2.thesportsdb.com/images/media/team/badge/gi170k1589807275.png",
       "awayLogo": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png",
-      "score": "— - —",
-      "status": "Scheduled",
+      "score": "1 - 0",
+      "status": "Live",
       "minute": 0,
       "time": "15:00",
       "day": "16",
@@ -311,5 +311,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-16T01:16:33.661051Z"
+  "updatedAt": "2026-12-16T16:01:21.553804Z"
 }
