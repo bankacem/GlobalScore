@@ -5815,5 +5815,51 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494156": {
+    "eventId": "2494156",
+    "slug": "2026-12-19-brentford-newcastle-united",
+    "date": "2026-12-19",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "lastGenerated": "2026-12-18T11:24:22.593197+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506332": {
+    "eventId": "2506332",
+    "slug": "2026-12-19-sevilla-racing-de-santander",
+    "date": "2026-12-19",
+    "home": "Sevilla",
+    "away": "Racing de Santander",
+    "lastGenerated": "2026-12-18T11:24:22.593197+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-19-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-19-matchday-football-guide",
+    "date": "2026-12-19",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-18T11:24:22.593197+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
