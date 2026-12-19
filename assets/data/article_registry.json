@@ -5861,5 +5861,80 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494150": {
+    "eventId": "2494150",
+    "slug": "2026-12-19-bournemouth-coventry-city",
+    "date": "2026-12-19",
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "lastGenerated": "2026-12-19T10:49:20.298370+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494151": {
+    "eventId": "2494151",
+    "slug": "2026-12-19-liverpool-tottenham-hotspur",
+    "date": "2026-12-19",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "lastGenerated": "2026-12-19T10:49:20.298370+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494154": {
+    "eventId": "2494154",
+    "slug": "2026-12-19-manchester-city-hull-city",
+    "date": "2026-12-19",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "lastGenerated": "2026-12-19T10:49:20.298370+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506329": {
+    "eventId": "2506329",
+    "slug": "2026-12-19-barcelona-real-sociedad",
+    "date": "2026-12-19",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "lastGenerated": "2026-12-19T10:49:20.298370+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506331": {
+    "eventId": "2506331",
+    "slug": "2026-12-19-valencia-espanyol",
+    "date": "2026-12-19",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "lastGenerated": "2026-12-19T10:49:20.298370+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
   }
 }
