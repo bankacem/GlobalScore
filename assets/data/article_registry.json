@@ -5936,5 +5936,126 @@
       "es"
     ],
     "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494152": {
+    "eventId": "2494152",
+    "slug": "2026-12-20-arsenal-manchester-united",
+    "date": "2026-12-20",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494155": {
+    "eventId": "2494155",
+    "slug": "2026-12-20-brighton-and-hove-albion-ipswich-town",
+    "date": "2026-12-20",
+    "home": "Brighton and Hove Albion",
+    "away": "Ipswich Town",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494158": {
+    "eventId": "2494158",
+    "slug": "2026-12-20-nottingham-forest-everton",
+    "date": "2026-12-20",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506333": {
+    "eventId": "2506333",
+    "slug": "2026-12-20-celta-vigo-atletico-madrid",
+    "date": "2026-12-20",
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506334": {
+    "eventId": "2506334",
+    "slug": "2026-12-20-deportivo-alaves-elche",
+    "date": "2026-12-20",
+    "home": "Deportivo Alavés",
+    "away": "Elche",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506335": {
+    "eventId": "2506335",
+    "slug": "2026-12-20-deportivo-de-a-coruna-real-madrid",
+    "date": "2026-12-20",
+    "home": "Deportivo de A Coruña",
+    "away": "Real Madrid",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506338": {
+    "eventId": "2506338",
+    "slug": "2026-12-20-rayo-vallecano-malaga",
+    "date": "2026-12-20",
+    "home": "Rayo Vallecano",
+    "away": "Málaga",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-20-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-20-matchday-football-guide",
+    "date": "2026-12-20",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-20T10:53:06.185123+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
