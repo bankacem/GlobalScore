@@ -6057,5 +6057,66 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494153": {
+    "eventId": "2494153",
+    "slug": "2026-12-21-chelsea-aston-villa",
+    "date": "2026-12-21",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "lastGenerated": "2026-12-21T13:05:11.402345+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2506330": {
+    "eventId": "2506330",
+    "slug": "2026-12-21-athletic-bilbao-real-betis",
+    "date": "2026-12-21",
+    "home": "Athletic Bilbao",
+    "away": "Real Betis",
+    "lastGenerated": "2026-12-21T13:05:11.402345+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561180": {
+    "eventId": "2561180",
+    "slug": "2026-12-22-abou-qir-fertilizers-wadi-degla",
+    "date": "2026-12-22",
+    "home": "Abou Qir Fertilizers",
+    "away": "Wadi Degla",
+    "lastGenerated": "2026-12-21T13:05:11.402345+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-21-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-21-matchday-football-guide",
+    "date": "2026-12-21",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-21T13:05:11.402345+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
