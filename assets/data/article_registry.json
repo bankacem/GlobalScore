@@ -6118,5 +6118,51 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2561181": {
+    "eventId": "2561181",
+    "slug": "2026-12-22-asyut-petroleum-enppi",
+    "date": "2026-12-22",
+    "home": "Asyut Petroleum",
+    "away": "ENPPI",
+    "lastGenerated": "2026-12-22T12:45:11.501068+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561182": {
+    "eventId": "2561182",
+    "slug": "2026-12-22-ghazl-el-mahalla-al-mokawloon-al-arab",
+    "date": "2026-12-22",
+    "home": "Ghazl El Mahalla",
+    "away": "Al-Mokawloon al-Arab",
+    "lastGenerated": "2026-12-22T12:45:11.501068+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-22-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-22-matchday-football-guide",
+    "date": "2026-12-22",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-22T12:45:11.501068+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
