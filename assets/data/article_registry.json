@@ -6164,5 +6164,66 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2561184": {
+    "eventId": "2561184",
+    "slug": "2026-12-23-al-masry-el-gouna",
+    "date": "2026-12-23",
+    "home": "Al Masry",
+    "away": "El Gouna",
+    "lastGenerated": "2026-12-23T12:23:04.125274+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561185": {
+    "eventId": "2561185",
+    "slug": "2026-12-23-zamalek-tala-ea-el-gaish",
+    "date": "2026-12-23",
+    "home": "Zamalek",
+    "away": "Tala'ea El Gaish",
+    "lastGenerated": "2026-12-23T12:23:04.125274+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561186": {
+    "eventId": "2561186",
+    "slug": "2026-12-23-smouha-pyramids",
+    "date": "2026-12-23",
+    "home": "Smouha",
+    "away": "Pyramids",
+    "lastGenerated": "2026-12-23T12:23:04.125274+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-23-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-23-matchday-football-guide",
+    "date": "2026-12-23",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-23T12:23:04.125274+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
