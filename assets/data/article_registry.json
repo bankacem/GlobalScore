@@ -6225,5 +6225,66 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2561187": {
+    "eventId": "2561187",
+    "slug": "2026-12-24-al-ittihad-alexandria-zed",
+    "date": "2026-12-24",
+    "home": "Al Ittihad Alexandria",
+    "away": "ZED",
+    "lastGenerated": "2026-12-24T12:32:34.657499+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561188": {
+    "eventId": "2561188",
+    "slug": "2026-12-24-petrojet-modern-sport",
+    "date": "2026-12-24",
+    "home": "Petrojet",
+    "away": "Modern Sport",
+    "lastGenerated": "2026-12-24T12:32:34.657499+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561189": {
+    "eventId": "2561189",
+    "slug": "2026-12-24-ceramica-cleopatra-al-ahly",
+    "date": "2026-12-24",
+    "home": "Ceramica Cleopatra",
+    "away": "Al Ahly",
+    "lastGenerated": "2026-12-24T12:32:34.657499+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "hub:2026-12-24-matchday-football-guide": {
+    "eventId": "",
+    "slug": "2026-12-24-matchday-football-guide",
+    "date": "2026-12-24",
+    "home": "GlobalScore",
+    "away": "Matchday guide",
+    "lastGenerated": "2026-12-24T12:32:34.657499+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-matchday-hub-v1",
+    "type": "matchday-hub"
   }
 }
