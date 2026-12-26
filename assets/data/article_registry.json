@@ -6317,5 +6317,65 @@
     ],
     "templateVersion": "2026-08-matchday-hub-v1",
     "type": "matchday-hub"
+  },
+  "snapshot:2494161": {
+    "eventId": "2494161",
+    "slug": "2026-12-26-newcastle-united-manchester-city",
+    "date": "2026-12-26",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "lastGenerated": "2026-12-26T11:44:03.412812+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494162": {
+    "eventId": "2494162",
+    "slug": "2026-12-26-fulham-brighton-and-hove-albion",
+    "date": "2026-12-26",
+    "home": "Fulham",
+    "away": "Brighton and Hove Albion",
+    "lastGenerated": "2026-12-26T11:44:03.412812+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2494163": {
+    "eventId": "2494163",
+    "slug": "2026-12-26-everton-sunderland",
+    "date": "2026-12-26",
+    "home": "Everton",
+    "away": "Sunderland",
+    "lastGenerated": "2026-12-26T11:44:03.412812+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
+  },
+  "snapshot:2561191": {
+    "eventId": "2561191",
+    "slug": "2026-12-27-enppi-national-bank-of-egypt",
+    "date": "2026-12-27",
+    "home": "ENPPI",
+    "away": "National Bank of Egypt",
+    "lastGenerated": "2026-12-26T11:44:03.412812+00:00",
+    "languages": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "templateVersion": "2026-08-editorial-v2"
   }
 }
